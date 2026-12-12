@@ -10,7 +10,7 @@
 <body>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="index.html" aria-label="Portfolio home">Portfolio</a>
+      <a class="brand" href="index.html" aria-label="Yashar Suleyman home">Yashar Suleyman</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
         <span class="sr-only">Toggle navigation</span>
         <span class="nav-toggle-bar"></span>
@@ -26,13 +26,79 @@
   </header>
 
   <main>
-    <section class="page container">
-      <p class="eyebrow">About</p>
-      <h1>About me</h1>
-      <div class="prose">
-        <p>A short biography goes here.</p>
-        <p>Write about your interests, experience, and goals.</p>
-      </div>
+    <section class="page about-page container">
+      <header class="page-header">
+        <p class="eyebrow">ABOUT</p>
+        <h1>About me</h1>
+      </header>
+
+      <section class="content-section" aria-labelledby="education-heading">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <h2 id="education-heading">Education</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <p class="timeline-period">Grades 1–4</p>
+              <h3>School No. 10</h3>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <p class="timeline-period">Grades 5–11</p>
+              <h3>Gənc İstedadlar Liseyi (Young Talents Lyceum)</h3>
+            </div>
+          </li>
+          <li class="timeline-item current">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <p class="timeline-period">Current</p>
+              <h3>ADA University — B.S. in Computer Science</h3>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="content-section" aria-labelledby="activities-heading">
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <h2 id="activities-heading">Activities &amp; Volunteering</h2>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-card">
+            <span class="card-marker" aria-hidden="true"></span>
+            <h3>Environmental Conservation</h3>
+            <p>Volunteer with the Association of Scouts of Azerbaijan community, including participation in the "Xəzəri Qoruyaq" coastal/environmental conservation initiative.</p>
+          </article>
+          <article class="activity-card">
+            <span class="card-marker" aria-hidden="true"></span>
+            <h3>Chess</h3>
+            <p>Active chess player holding 4th and 3rd category ratings with multiple tournament medals.</p>
+          </article>
+          <article class="activity-card">
+            <span class="card-marker" aria-hidden="true"></span>
+            <h3>UEFA Champions League Volunteering</h3>
+            <p>Participating in the SABAH volunteering program for UEFA Champions League events as a guide assisting visiting tourists.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" aria-labelledby="interests-heading">
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <h2 id="interests-heading">Interests</h2>
+        </div>
+        <ul class="interest-grid" aria-label="Interests">
+          <li><span aria-hidden="true"></span>Chess</li>
+          <li><span aria-hidden="true"></span>Sports (primarily basketball and football)</li>
+          <li><span aria-hidden="true"></span>Computers</li>
+          <li><span aria-hidden="true"></span>Mathematics</li>
+          <li><span aria-hidden="true"></span>Physics</li>
+        </ul>
+      </section>
     </section>
   </main>
 
