@@ -111,7 +111,23 @@ a {
 }
 
 .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 22rem);
+  align-items: center;
+  gap: clamp(2.5rem, 7vw, 5rem);
+}
+
+.hero-content {
   max-width: 46rem;
+}
+
+.profile-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow);
 }
 
 .eyebrow {
@@ -264,6 +280,15 @@ h1 {
   .nav-link {
     display: block;
     padding: 0.75rem;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-photo {
+    max-width: 22rem;
+    justify-self: center;
   }
 
   .project-grid {
