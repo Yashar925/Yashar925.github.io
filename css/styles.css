@@ -385,6 +385,10 @@ h1 {
   .project-card:hover {
     transform: none;
   }
+
+  .project-dialog[open] {
+    animation: none;
+  }
 }
 
 .project-grid {
@@ -421,6 +425,90 @@ h1 {
 .project-card p {
   margin-bottom: 0;
   color: var(--color-muted);
+}
+
+.project-card {
+  cursor: pointer;
+}
+
+.project-card:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+.project-dialog {
+  width: min(90vw, 68rem);
+  max-width: none;
+  max-height: 90vh;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 24px 64px rgba(4, 13, 20, 0.65);
+}
+
+.project-dialog[open] {
+  animation: dialog-in 180ms ease-out;
+}
+
+.project-dialog::backdrop {
+  background: rgba(4, 13, 20, 0.82);
+}
+
+.dialog-image {
+  display: block;
+  width: 100%;
+  max-height: calc(90vh - 4.25rem);
+  object-fit: contain;
+  background: #081923;
+}
+
+.dialog-title {
+  margin: 0;
+  padding: 1rem 3.5rem 1rem 1.25rem;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.dialog-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 1;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: rgba(15, 36, 51, 0.92);
+  color: var(--color-text);
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.dialog-close:hover,
+.dialog-close:focus-visible {
+  border-color: var(--color-accent);
+  background: var(--color-background);
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 .site-footer {

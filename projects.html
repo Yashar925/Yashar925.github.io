@@ -30,21 +30,21 @@
       <p class="eyebrow">Projects</p>
       <h1>Selected work</h1>
       <div class="project-grid">
-        <article class="project-card">
+        <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open larger view of Logic Gates Circuit Project">
           <img src="assets/images/project1.jpg.jpeg" alt="Logic gates circuit project">
           <div class="project-card-content">
             <h2>Logic Gates Circuit Project</h2>
             <p>Built physical AND, OR, and NOT logic gates and tested how LEDs responded when pressing buttons for each input combination. This hands-on electronics project helped me clearly understand how digital circuits process logical operations in real life.</p>
           </div>
         </article>
-        <article class="project-card">
+        <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open larger view of Biləcəri School Tech &amp; MakeCode Outreach">
           <img src="assets/images/project2.jpg.jpeg" alt="Biləcəri school technology outreach">
           <div class="project-card-content">
             <h2>Biləcəri School Tech &amp; MakeCode Outreach</h2>
             <p>Visited a school in Biləcəri to introduce students to basic technology concepts and visual coding activities using Microsoft MakeCode. Sharing these interactive lessons and seeing how engaged and excited the students were made it a rewarding experience.</p>
           </div>
         </article>
-        <article class="project-card">
+        <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open larger view of Line-Following LEGO Robot">
           <img src="assets/images/project3.jpg.JPEG" alt="Line-following LEGO robot">
           <div class="project-card-content">
             <h2>Line-Following LEGO Robot</h2>
@@ -54,6 +54,12 @@
       </div>
     </section>
   </main>
+
+  <dialog class="project-dialog" aria-labelledby="project-dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close project image">&times;</button>
+    <img class="dialog-image" src="" alt="">
+    <p class="dialog-title" id="project-dialog-title"></p>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container footer-content">
