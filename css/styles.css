@@ -266,7 +266,8 @@ h1 {
 
 .timeline-card,
 .activity-card,
-.interest-grid li {
+.interest-grid li,
+.project-card {
   border: 1px solid var(--color-border);
   background: var(--color-surface);
   box-shadow: var(--shadow);
@@ -362,7 +363,8 @@ h1 {
 @media (hover: hover) and (pointer: fine) {
   .timeline-card:hover,
   .activity-card:hover,
-  .interest-grid li:hover {
+  .interest-grid li:hover,
+  .project-card:hover {
     transform: translateY(-4px) scale(1.01);
     border-color: var(--color-accent);
     box-shadow: 0 18px 38px rgba(4, 13, 20, 0.38);
@@ -372,13 +374,15 @@ h1 {
 @media (prefers-reduced-motion: reduce) {
   .timeline-card,
   .activity-card,
-  .interest-grid li {
+  .interest-grid li,
+  .project-card {
     transition: none;
   }
 
   .timeline-card:hover,
   .activity-card:hover,
-  .interest-grid li:hover {
+  .interest-grid li:hover,
+  .project-card:hover {
     transform: none;
   }
 }
@@ -391,12 +395,22 @@ h1 {
 }
 
 .project-card {
-  min-height: 12rem;
-  padding: 1.5rem;
+  overflow: hidden;
   border: 1px solid var(--color-border);
   border-radius: 0.5rem;
   background: var(--color-surface);
   box-shadow: var(--shadow);
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.project-card-content {
+  padding: 1.5rem;
 }
 
 .project-card h2 {
